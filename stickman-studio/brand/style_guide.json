@@ -1,0 +1,89 @@
+{
+  "brand_name": "Stickman CS",
+  "palette": {
+    "bg": "#FAF7F2",
+    "grid": "#E5DFD3",
+    "divider": "#DDD6C7",
+    "ink": "#181B22",
+    "ink_soft": "#6E7485",
+    "ink_muted": "#9CA3AF",
+    "card_bg": "#FFFFFF",
+    "card_tint": "#F4F0E6",
+    "card_shadow": "#E2DACB",
+    "accent_primary": "#2563EB",
+    "accent_red": "#E5484D",
+    "accent_blue": "#2563EB",
+    "accent_teal": "#0D9488",
+    "accent_amber": "#D97706",
+    "accent_purple": "#7C3AED",
+    "highlight_yellow": "#FDE047"
+  },
+  "font_path": "brand/fonts/Geist-Variable.ttf",
+  "font_weights": {
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600,
+    "bold": 700,
+    "extrabold": 800
+  },
+  "formats": {
+    "short": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "supersample": 2,
+      "safe_top": 110,
+      "safe_bottom": 270,
+      "safe_right": 110,
+      "safe_left": 110
+    },
+    "long": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "supersample": 2,
+      "safe_top": 60,
+      "safe_bottom": 90,
+      "safe_right": 90,
+      "safe_left": 90
+    }
+  },
+  "narration": {
+    "default_provider": "edge",
+    "target_lufs": -14,
+    "bg_music_db": -25,
+    "sfx_db": -10,
+    "inter_beat_gap_sec": 0.14,
+    "providers": {
+      "edge": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "base_rate": "+7%",
+        "emotion_tuning": {
+          "neutral": {"rate": "+7%", "pitch": "+0Hz"},
+          "smug": {"rate": "+4%", "pitch": "-1Hz"},
+          "excited": {"rate": "+11%", "pitch": "+2Hz"},
+          "stressed": {"rate": "+13%", "pitch": "+3Hz"},
+          "shocked": {"rate": "+8%", "pitch": "+3Hz"},
+          "deadpan": {"rate": "+2%", "pitch": "-2Hz"}
+        }
+      },
+      "openai": {
+        "model": "gpt-4o-mini-tts",
+        "voice": "ash",
+        "instructions": "Speak like a sharp, witty tech YouTuber explaining computer science on a napkin to a friend. Fast-paced, punchy, natural contractions, subtle dry humor, crisp emphasis on key words, never robotic or overly formal."
+      },
+      "elevenlabs": {
+        "model": "eleven_multilingual_v2",
+        "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+        "stability": 0.42,
+        "similarity_boost": 0.78,
+        "style": 0.35
+      },
+      "gemini": {
+        "model": "gemini-2.5-flash-preview-tts",
+        "voice": "Puck",
+        "style_prompt": "Say this fast-paced, witty, conversational, like a smart tech explainer YouTuber with crisp comedic timing:"
+      }
+    }
+  }
+}
